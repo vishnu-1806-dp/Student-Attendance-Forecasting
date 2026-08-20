@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login | Student Attendance Forecasting</title>
+  <link rel="stylesheet" href="style.css?v=8" />
+</head>
+<body class="auth-body">
+  <main class="auth-shell">
+    <section class="auth-visual">
+      <div class="auth-brand"><span class="brand-mark">SA</span><span>Student Attendance Forecasting</span></div>
+      <div class="auth-visual-content">
+        <span class="auth-kicker">ATTENDANCE ANALYTICS</span>
+        <h1>Make attendance<br><span>predictable.</span></h1>
+        <p>Track student attendance, forecast the next month and identify students who may need support.</p>
+        <div class="auth-highlights">
+          <div><b>01</b><span>Attendance analytics</span></div>
+          <div><b>02</b><span>Data-driven forecasting</span></div>
+          <div><b>03</b><span>Risk-based insights</span></div>
+        </div>
+      </div>
+      <div class="auth-waves" aria-hidden="true"><span></span><span></span><span></span></div>
+    </section>
+
+    <section class="auth-panel">
+      <div class="auth-form-wrap">
+        <div class="mobile-brand"><span class="brand-mark">SA</span><strong>Attendance Forecasting</strong></div>
+        <span class="form-kicker">WELCOME BACK</span>
+        <h2>Sign in to your account</h2>
+        <p class="auth-sub">Use your faculty or administrator credentials to continue.</p>
+        <div id="loginError" class="auth-message error-box hidden"></div>
+
+        <form id="loginForm" class="modern-form">
+          <label for="username">Username</label>
+          <div class="input-wrap"><span class="input-icon">@</span><input id="username" type="text" autocomplete="username" placeholder="Enter your username" required /></div>
+          <label for="password">Password</label>
+          <div class="input-wrap"><span class="input-icon">●</span><input id="password" type="password" autocomplete="current-password" placeholder="Enter your password" required /><button type="button" class="toggle-password" data-target="password" aria-label="Show password">Show</button></div>
+          <div class="form-row"><label class="check-label"><input id="remember" type="checkbox" /> <span>Remember me</span></label><span class="form-help">Admin can reset passwords</span></div>
+          <button class="btn btn-primary auth-submit" id="loginSubmit" type="submit">Sign in <span>→</span></button>
+        </form>
+
+        <p class="switch-auth">New to the system? <a href="register.html">Create a faculty account</a></p>
+      </div>
+    </section>
+  </main>
+  <script src="login.js?v=8"></script>
+</body>
+</html>

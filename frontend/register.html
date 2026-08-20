@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create Account | Student Attendance Forecasting</title>
+  <link rel="stylesheet" href="style.css?v=8" />
+</head>
+<body class="auth-body">
+  <main class="auth-shell">
+    <section class="auth-visual register-visual">
+      <div class="auth-brand"><span class="brand-mark">SA</span><span>Student Attendance Forecasting</span></div>
+      <div class="auth-visual-content">
+        <span class="auth-kicker">SMART ACADEMIC INSIGHTS</span>
+        <h1>Turn attendance<br><span>data into action.</span></h1>
+        <p>Create your faculty account and use one dashboard for attendance trends, forecasts, risks and model insights.</p>
+        <div class="stat-strip"><div><strong>5</strong><span>months history</span></div><div><strong>1</strong><span>forecast month</span></div><div><strong>3</strong><span>risk levels</span></div></div>
+      </div>
+      <div class="auth-waves" aria-hidden="true"><span></span><span></span><span></span></div>
+    </section>
+
+    <section class="auth-panel">
+      <div class="auth-form-wrap register-form-wrap">
+        <div class="mobile-brand"><span class="brand-mark">SA</span><strong>Attendance Forecasting</strong></div>
+        <span class="form-kicker">GET STARTED</span>
+        <h2>Create your account</h2>
+        <p class="auth-sub">Register a faculty account and choose the department/student group you will manage.</p>
+        <div id="registerMessage" class="auth-message hidden"></div>
+
+        <form id="registerForm" class="modern-form">
+          <label for="fullName">Full name</label>
+          <div class="input-wrap"><span class="input-icon">N</span><input id="fullName" type="text" autocomplete="name" placeholder="Enter your full name" required /></div>
+          <label for="department">Department</label>
+          <div class="input-wrap"><span class="input-icon"></span><select id="department" required><option value="">Select department</option><option value="CSE">CSE </option><option value="ECE">ECE  </option><option value="IT">IT </option><option value="EEE">EEE </option></select></div>
+          <label for="regUsername">Faculty ID / Username</label>
+          <div class="input-wrap"><span class="input-icon">@</span><input id="regUsername" type="text" autocomplete="username" placeholder="Choose a username" minlength="3" required /></div>
+          <label for="regPassword">Password</label>
+          <div class="input-wrap"><span class="input-icon">●</span><input id="regPassword" type="password" autocomplete="new-password" placeholder="At least 6 characters" minlength="6" required /><button type="button" class="toggle-password" data-target="regPassword">Show</button></div>
+          <label for="confirmPassword">Confirm password</label>
+          <div class="input-wrap"><span class="input-icon">●</span><input id="confirmPassword" type="password" autocomplete="new-password" placeholder="Re-enter your password" minlength="6" required /><button type="button" class="toggle-password" data-target="confirmPassword">Show</button></div>
+          <button class="btn btn-primary auth-submit" id="registerSubmit" type="submit">Create account <span>→</span></button>
+        </form>
+
+        <p class="switch-auth">Already have an account? <a href="login.html">Sign in</a></p>
+        <p class="small-note">Administrator accounts are created and managed from the admin area.</p>
+      </div>
+    </section>
+  </main>
+  <script src="register.js?v=8"></script>
+</body>
+</html>

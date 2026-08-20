@@ -1,0 +1,14 @@
+[
+  "month_1_attendance",
+  "month_2_attendance",
+  "month_3_attendance",
+  "month_4_attendance",
+  "month_5_attendance",
+  "overall_attendance",
+  "recent_attendance",
+  "attendance_trend",
+  "attendance_volatility",
+  "absence_count",
+  "absence_streak",
+  "days_observed"
+]

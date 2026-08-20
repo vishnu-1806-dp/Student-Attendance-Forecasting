@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Attendance Forecasting</title>
+  <link rel="stylesheet" href="style.css?v=7" />
+</head>
+<body>
+  <div id="toast" class="toast hidden"></div>
+  <div id="loading" class="loading hidden"><div class="spinner"></div><span>Loading...</span></div>
+
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark">SA</div>
+      <div><strong>Student</strong><strong>Attendance</strong><strong>Forecasting</strong></div>
+    </div>
+    <nav>
+      <button class="nav-item active" data-page="dashboard">Overview</button>
+      <button class="nav-item" data-page="students">Students</button>
+      <button class="nav-item" data-page="details">Student Details</button>
+      <button class="nav-item" data-page="model">Model Performance</button>
+      <button class="nav-item" data-page="data">Data</button>
+      <button class="nav-item" data-page="account">Account</button>
+    </nav>
+    <div class="sidebar-note">
+      <strong>Risk thresholds</strong>
+      <div><span class="dot red"></span> High Risk &lt; 60%</div>
+      <div><span class="dot amber"></span> At Risk 60–74.99%</div>
+      <div><span class="dot green"></span> On Track ≥ 75%</div>
+    </div>
+    <div class="connection"><span id="healthDot" class="dot red"></span><span id="healthText">Checking backend...</span></div>
+    <div class="account-badge">
+      <div class="who">
+        <strong id="accountUsername">—</strong>
+        <span class="role-tag" id="accountRole">—</span>
+        <span id="accountAssignment" class="account-assignment"></span>
+      </div>
+      <button class="logout-btn" id="logoutBtn">Log out</button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">ACADEMIC ATTENDANCE</p>
+        <h1 id="pageTitle">Overview Dashboard</h1>
+      </div>
+      <div class="topbar-right"><span id="lastUpdated">—</span></div>
+    </header>
+
+    <section id="page-dashboard" class="page active"></section>
+    <section id="page-students" class="page"></section>
+    <section id="page-details" class="page"></section>
+    <section id="page-model" class="page"></section>
+    <section id="page-data" class="page"></section>
+    <section id="page-account" class="page"></section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="app.js?v=7"></script>
+</body>
+</html>

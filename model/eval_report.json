@@ -1,0 +1,127 @@
+{
+  "task": "Predict Month 6 attendance rate from Months 1-5",
+  "model": "XGBRegressor (XGBoost)",
+  "split_strategy": "Train/test split by student ID (80/20), test_size=0.2, random_state=42. Each student contributes exactly one training example, so this is equivalent to a student-level split at the row level, preventing any student's data from appearing in both train and test.",
+  "n_students_total": 4000,
+  "n_students_skipped": 0,
+  "n_train_samples": 3200,
+  "n_test_samples": 800,
+  "test_set_metrics": {
+    "mae": 0.0784,
+    "rmse": 0.1027,
+    "r2": 0.6968,
+    "at_risk_flag_agreement": 0.91
+  },
+  "cross_validation": {
+    "method": "5-Fold KFold (shuffled, random_state=42)",
+    "mae_per_fold": [
+      0.0784,
+      0.0763,
+      0.0794,
+      0.0742,
+      0.0763
+    ],
+    "mae_mean": 0.0769,
+    "mae_std": 0.0018,
+    "r2_per_fold": [
+      0.6968,
+      0.7031,
+      0.6942,
+      0.7333,
+      0.6827
+    ],
+    "r2_mean": 0.702,
+    "r2_std": 0.017
+  },
+  "feature_importances": {
+    "month_1_attendance": 0.018123003724708046,
+    "month_2_attendance": 0.013664067073848638,
+    "month_3_attendance": 0.019995420221456856,
+    "month_4_attendance": 0.01623636034498515,
+    "month_5_attendance": 0.16994140235054164,
+    "overall_attendance": 0.07840440049895604,
+    "recent_attendance": 0.4933914903896246,
+    "attendance_trend": 0.034458650502011946,
+    "attendance_volatility": 0.018738300580854222,
+    "absence_count": 0.12200472669467231,
+    "absence_streak": 0.015042177618340535,
+    "days_observed": 0.0
+  },
+  "predicted_vs_actual_sample": [
+    {
+      "student_id": "STU0007",
+      "actual_month_6": 1.0,
+      "predicted_month_6": 0.7066876292228699
+    },
+    {
+      "student_id": "STU0009",
+      "actual_month_6": 0.9,
+      "predicted_month_6": 0.8277285099029541
+    },
+    {
+      "student_id": "STU0013",
+      "actual_month_6": 0.75,
+      "predicted_month_6": 0.8402613401412964
+    },
+    {
+      "student_id": "STU0015",
+      "actual_month_6": 0.45,
+      "predicted_month_6": 0.44161558151245117
+    },
+    {
+      "student_id": "STU0018",
+      "actual_month_6": 1.0,
+      "predicted_month_6": 0.8596377968788147
+    },
+    {
+      "student_id": "STU0024",
+      "actual_month_6": 0.8,
+      "predicted_month_6": 0.6670739054679871
+    },
+    {
+      "student_id": "STU0027",
+      "actual_month_6": 0.95,
+      "predicted_month_6": 0.9592034816741943
+    },
+    {
+      "student_id": "STU0030",
+      "actual_month_6": 0.55,
+      "predicted_month_6": 0.517913818359375
+    },
+    {
+      "student_id": "STU0031",
+      "actual_month_6": 0.8,
+      "predicted_month_6": 0.8435086011886597
+    },
+    {
+      "student_id": "STU0033",
+      "actual_month_6": 0.85,
+      "predicted_month_6": 0.8657674789428711
+    },
+    {
+      "student_id": "STU0034",
+      "actual_month_6": 0.8,
+      "predicted_month_6": 0.8206009268760681
+    },
+    {
+      "student_id": "STU0045",
+      "actual_month_6": 0.7,
+      "predicted_month_6": 0.5617660284042358
+    },
+    {
+      "student_id": "STU0046",
+      "actual_month_6": 1.0,
+      "predicted_month_6": 0.8840299844741821
+    },
+    {
+      "student_id": "STU0052",
+      "actual_month_6": 0.85,
+      "predicted_month_6": 0.6003499627113342
+    },
+    {
+      "student_id": "STU0053",
+      "actual_month_6": 0.6,
+      "predicted_month_6": 0.8464705944061279
+    }
+  ]
+}
