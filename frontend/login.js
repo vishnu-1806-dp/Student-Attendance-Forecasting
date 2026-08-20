@@ -1,8 +1,8 @@
 const API_BASE_URL =
-  window.location.hostname === "localhost" ||
-  window.location.hostname === "127.0.0.1"
-    ? "http://127.0.0.1:8000"
-    : "https://student-attendance-forecasting-hf04.onrender.com";
+    window.location.hostname === "localhost" ||
+    window.location.hostname === "127.0.0.1"
+        ? "http://127.0.0.1:8000"
+        : "https://student-attendance-api-br93.onrender.com";
 const $ = (id) => document.getElementById(id);
 
 function initPasswordToggles() {

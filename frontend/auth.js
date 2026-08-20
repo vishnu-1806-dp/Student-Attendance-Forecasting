@@ -1,5 +1,8 @@
-const API_BASE_URL = "http://127.0.0.1:8000";
-
+const API_BASE_URL =
+    window.location.hostname === "localhost" ||
+    window.location.hostname === "127.0.0.1"
+        ? "http://127.0.0.1:8000"
+        : "https://student-attendance-api-br93.onrender.com";
 function $(id) { return document.getElementById(id); }
 function showError(id, message) { const el = $(id); el.textContent = message; el.classList.remove("hidden"); }
 function clearError(id) { const el = $(id); el.textContent = ""; el.classList.add("hidden"); }
